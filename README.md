@@ -57,7 +57,7 @@ Errors are written to the running operation so BILLmanager retries them; configu
 ## Tested
 
 1. CI: the real executable is run like BILLmanager runs it against a simulated BILLmanager (SQLite database with BILLmanager's columns, fake `mgrctl`) and a stateful mock of the User API: order + payment + activation, retry without a second order, tariff/product map/internal name resolution, unpaid invoice then retry, renewal once per period, suspension behaviour of this group, tariff change and rollback, sync, close.
-2. OTE: Not run on OTE.
+2. OTE: 27/12/2026, product 1589 (vStorage 01), cycle 1 month: `open`, `sync_item`, `prolong`, `close` passed against the real OTE API; `suspend`/`resume` were refused as designed (no suspension in the User API) and opened a manual task.
 
 ## License
 
