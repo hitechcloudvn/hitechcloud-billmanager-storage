@@ -1,0 +1,7 @@
+parameters:
+  level: 6
+  paths:
+    - tests
+    - processing/pmhitechcloudstorage
+  bootstrapFiles:
+    - lib/hitechcloud-billmanager-storage/vendor/autoload.php
